@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b1ddb0ebf375161dcc738c627d51c0fe {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b1ddb0ebf375161dcc738c627d51c0fe" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b1ddb0ebf375161dcc738c627d51c0fe = L.map(
+                "map_b1ddb0ebf375161dcc738c627d51c0fe",
+                {
+                    center: [54.0, -2.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_42603658f4834091beb53001d5261fd6 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_42603658f4834091beb53001d5261fd6.addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            var marker_5acc81e4cc73c34535ecae29e0b96e94 = L.marker(
+                [57.0, -4.0],
+                {
+}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            var icon_a143747f4f9c654596f8ce822c94f5bc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8b2b7e769d354e323302c3a436a4627e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_18fc19a747be81707358ebbcba8128ce = $(`<div id="html_18fc19a747be81707358ebbcba8128ce" style="width: 100.0%; height: 100.0%;">Scotland<br>Avg Load: 3000.00 MW<br>Avg Gen: 6605.69 MW</div>`)[0];
+                popup_8b2b7e769d354e323302c3a436a4627e.setContent(html_18fc19a747be81707358ebbcba8128ce);
+            
+        
+
+        marker_5acc81e4cc73c34535ecae29e0b96e94.bindPopup(popup_8b2b7e769d354e323302c3a436a4627e)
+        ;
+
+        
+    
+    
+            marker_5acc81e4cc73c34535ecae29e0b96e94.bindTooltip(
+                `<div>
+                     Scotland
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5acc81e4cc73c34535ecae29e0b96e94.setIcon(icon_a143747f4f9c654596f8ce822c94f5bc);
+            
+    
+            var marker_8ef213508cdc9499a1dd12fc2307e7ea = L.marker(
+                [55.0, -2.0],
+                {
+}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            var icon_1eae2db0d4644f1d04c595a61c53f998 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4f9f4a385c66f7cf51b9bcf932f6b9ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2d12a32db31b976a91ac8ea3ea3e793f = $(`<div id="html_2d12a32db31b976a91ac8ea3ea3e793f" style="width: 100.0%; height: 100.0%;">North England<br>Avg Load: 5000.00 MW<br>Avg Gen: 4443.60 MW</div>`)[0];
+                popup_4f9f4a385c66f7cf51b9bcf932f6b9ac.setContent(html_2d12a32db31b976a91ac8ea3ea3e793f);
+            
+        
+
+        marker_8ef213508cdc9499a1dd12fc2307e7ea.bindPopup(popup_4f9f4a385c66f7cf51b9bcf932f6b9ac)
+        ;
+
+        
+    
+    
+            marker_8ef213508cdc9499a1dd12fc2307e7ea.bindTooltip(
+                `<div>
+                     North England
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8ef213508cdc9499a1dd12fc2307e7ea.setIcon(icon_1eae2db0d4644f1d04c595a61c53f998);
+            
+    
+            var marker_209b0bc67758250ae8cc678dcd0417e1 = L.marker(
+                [52.5, -1.5],
+                {
+}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            var icon_835f275ee4c3f67fabd133d4bd0af57a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_da9111821045d51366acf2f3d90fc3cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f20ffcf7b0f831b55c50551cfe6ed23 = $(`<div id="html_3f20ffcf7b0f831b55c50551cfe6ed23" style="width: 100.0%; height: 100.0%;">Midlands<br>Avg Load: 5000.00 MW<br>Avg Gen: 4169.83 MW</div>`)[0];
+                popup_da9111821045d51366acf2f3d90fc3cc.setContent(html_3f20ffcf7b0f831b55c50551cfe6ed23);
+            
+        
+
+        marker_209b0bc67758250ae8cc678dcd0417e1.bindPopup(popup_da9111821045d51366acf2f3d90fc3cc)
+        ;
+
+        
+    
+    
+            marker_209b0bc67758250ae8cc678dcd0417e1.bindTooltip(
+                `<div>
+                     Midlands
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_209b0bc67758250ae8cc678dcd0417e1.setIcon(icon_835f275ee4c3f67fabd133d4bd0af57a);
+            
+    
+            var marker_0d45f62fe6e8de4bc7a1e78ea3e83c96 = L.marker(
+                [52.0, -3.5],
+                {
+}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            var icon_c7c9c696a433384d40ba14fef09b4f9f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_809c30a7824c3b49f223544d8d594dd6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0418d17cbbc9e05ac78c84e6e3fda0ef = $(`<div id="html_0418d17cbbc9e05ac78c84e6e3fda0ef" style="width: 100.0%; height: 100.0%;">Wales<br>Avg Load: 2000.00 MW<br>Avg Gen: 2616.91 MW</div>`)[0];
+                popup_809c30a7824c3b49f223544d8d594dd6.setContent(html_0418d17cbbc9e05ac78c84e6e3fda0ef);
+            
+        
+
+        marker_0d45f62fe6e8de4bc7a1e78ea3e83c96.bindPopup(popup_809c30a7824c3b49f223544d8d594dd6)
+        ;
+
+        
+    
+    
+            marker_0d45f62fe6e8de4bc7a1e78ea3e83c96.bindTooltip(
+                `<div>
+                     Wales
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0d45f62fe6e8de4bc7a1e78ea3e83c96.setIcon(icon_c7c9c696a433384d40ba14fef09b4f9f);
+            
+    
+            var marker_fcc2f1d1bf15d99f66b293f77a84be80 = L.marker(
+                [51.0, -3.0],
+                {
+}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            var icon_7adbf6b1094bad4e640518d891af84fc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_507b1a238e230c618490bd9aea4a6f93 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f5a403b9c0215fb7784f67dcf2ec414 = $(`<div id="html_3f5a403b9c0215fb7784f67dcf2ec414" style="width: 100.0%; height: 100.0%;">South West England<br>Avg Load: 3000.00 MW<br>Avg Gen: 5270.10 MW</div>`)[0];
+                popup_507b1a238e230c618490bd9aea4a6f93.setContent(html_3f5a403b9c0215fb7784f67dcf2ec414);
+            
+        
+
+        marker_fcc2f1d1bf15d99f66b293f77a84be80.bindPopup(popup_507b1a238e230c618490bd9aea4a6f93)
+        ;
+
+        
+    
+    
+            marker_fcc2f1d1bf15d99f66b293f77a84be80.bindTooltip(
+                `<div>
+                     South West England
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fcc2f1d1bf15d99f66b293f77a84be80.setIcon(icon_7adbf6b1094bad4e640518d891af84fc);
+            
+    
+            var marker_a28e10c21cdb39b541b42cd61c4fd144 = L.marker(
+                [51.0, 0.0],
+                {
+}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            var icon_256f61d3e8018478e27e6ab326b92542 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_079f0adafb5fb368603ff6fa408e5b10 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_863d1941892e616e52f818803fa5e8ab = $(`<div id="html_863d1941892e616e52f818803fa5e8ab" style="width: 100.0%; height: 100.0%;">South East England<br>Avg Load: 10000.00 MW<br>Avg Gen: 4893.87 MW</div>`)[0];
+                popup_079f0adafb5fb368603ff6fa408e5b10.setContent(html_863d1941892e616e52f818803fa5e8ab);
+            
+        
+
+        marker_a28e10c21cdb39b541b42cd61c4fd144.bindPopup(popup_079f0adafb5fb368603ff6fa408e5b10)
+        ;
+
+        
+    
+    
+            marker_a28e10c21cdb39b541b42cd61c4fd144.bindTooltip(
+                `<div>
+                     South East England
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a28e10c21cdb39b541b42cd61c4fd144.setIcon(icon_256f61d3e8018478e27e6ab326b92542);
+            
+    
+            var poly_line_aed5085b8b40f8cd5073fc6dde816c7d = L.polyline(
+                [[57.0, -4.0], [55.0, -2.0]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 10}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            poly_line_aed5085b8b40f8cd5073fc6dde816c7d.bindTooltip(
+                `<div>
+                     Line: Scotland-North<br>Avg Flow: 3605.69 MW (Scotland -> North England)<br>Capacity: 6000.00 MW
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_3d2b76e94db7d13bbea794c8dfa51bc6 = L.polyline(
+                [[55.0, -2.0], [52.5, -1.5]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 10}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            poly_line_3d2b76e94db7d13bbea794c8dfa51bc6.bindTooltip(
+                `<div>
+                     Line: North-Midlands<br>Avg Flow: 2057.26 MW (North England -> Midlands)<br>Capacity: 5000.00 MW
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_726bbe10bd3d1c2b33d6fcab4ecfa4ba = L.polyline(
+                [[52.5, -1.5], [51.0, 0.0]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 10}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            poly_line_726bbe10bd3d1c2b33d6fcab4ecfa4ba.bindTooltip(
+                `<div>
+                     Line: Midlands-South East<br>Avg Flow: 2292.31 MW (Midlands -> South East England)<br>Capacity: 5000.00 MW
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_e1e09ff6a6fe284c7c01b70deed8ac30 = L.polyline(
+                [[55.0, -2.0], [52.0, -3.5]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 10}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            poly_line_e1e09ff6a6fe284c7c01b70deed8ac30.bindTooltip(
+                `<div>
+                     Line: North-Wales<br>Avg Flow: 992.03 MW (North England -> Wales)<br>Capacity: 3000.00 MW
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_97405f04bd5d656d090a32b0dcf8900e = L.polyline(
+                [[52.0, -3.5], [52.5, -1.5]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 10}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            poly_line_97405f04bd5d656d090a32b0dcf8900e.bindTooltip(
+                `<div>
+                     Line: Wales-Midlands<br>Avg Flow: 1065.23 MW (Wales -> Midlands)<br>Capacity: 3000.00 MW
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_9698bf532302500c97f8345b6b6f930e = L.polyline(
+                [[52.0, -3.5], [51.0, -3.0]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 10}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            poly_line_9698bf532302500c97f8345b6b6f930e.bindTooltip(
+                `<div>
+                     Line: Wales-South West<br>Avg Flow: 543.72 MW (Wales -> South West England)<br>Capacity: 4000.00 MW
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_9b45ca4c11afd6fafce8dfa2e9d36d41 = L.polyline(
+                [[51.0, -3.0], [51.0, 0.0]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 10}
+            ).addTo(map_b1ddb0ebf375161dcc738c627d51c0fe);
+        
+    
+            poly_line_9b45ca4c11afd6fafce8dfa2e9d36d41.bindTooltip(
+                `<div>
+                     Line: South West-South East<br>Avg Flow: 2813.82 MW (South West England -> South East England)<br>Capacity: 5000.00 MW
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
